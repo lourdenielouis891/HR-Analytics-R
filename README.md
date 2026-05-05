@@ -10,9 +10,9 @@ This project analyzes HR employee data using R to identify workforce trends and 
 - readr
 
 ## 📈 Key Insights
-- Majority of employees are Active
-- Full-time employees dominate the workforce
-- Some departments show higher employee concentration
+- 86.4% of employees are Active (2,458 out of 2,845)
+- Production is the largest department with 1,910 employees
+- Full-Time (35%), Contract (33%), Part-Time (31%) — nearly equal distribution
 
 ## 📊 Visualizations
 
